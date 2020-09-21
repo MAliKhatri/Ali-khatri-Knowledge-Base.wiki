@@ -3,22 +3,44 @@
 * * * 
 
 
-# Individual Task 1:
+# An Introduction to Research Methodology, Practices & Skills.
 
 
-**Aim:**
+## Abstract
+
+
+Before working on researching skills, lets figure out what research actually is. A research is generally speaking the attempt to answer a question. It is done such that more knowledge can be gained about a specific topic or a specific system. Research also means conducting surveys, performing experiments and observing them or going on archaeological digs. While these activities are crucial for advancing human knowledge. 
+On the organizational level, Research is conducted to find out new Trends, topics and innovations in the market for the organization. It is also conducted to create or deploy a new product or service. This paper is focused on the following skills.
+
+
 * How to perform good research?
 * How does a person become good at research?
 * How to get up to speed on basic research skills and to find, organize and use the information you need to put together a decent research paper?
 
-Before working on researching skills, lets figure out what research actually is. A research is generally speaking the attempt to answer a question. It is done such that more knowledge can be gained about a specific topic or a specific system. Research also means conducting surveys, performing experiments and observing them or going on archaeological digs. While these activities are crucial for advancing human knowledge. 
-On the organizational level, Research is conducted to find out new Trends, topics and innovations in the market for the organization. It is also conducted to create or deploy a new product or service. 
+
+
+***
+
+
+## Introduction
+
+Research is a careful and detailed study into a specific problem, concern, or issue using the scientific method. It's the adult form of the science fair projects back in elementary school, where you try and learn something by performing an experiment. This is best accomplished by turning the issue into a question, with the intent of the research to answer the question.
+
+
+Research can be about anything, and we hear about all different types of research in the news. Cancer research has 'Breakthrough Cancer-Killing Treatment Has No Side Effects in Mice,' and 'Baby Born with HIV Cured.' Each of these began with an issue or a problem (such as cancer or HIV), and they had a question, like, 'Does medication X reduce cancerous tissue or HIV infections?' There are a lot of fields which research on an organizational and an academic level.
+
+
+***
+
+
+## Research Methodologies
+
 
 
 **The research process is really easy to implement and manage if broken down into steps.**
 
 
-### To research effectively, organize and put together a decent research paper the following points should be considered:
+#### To research effectively, organize and put together a decent research paper the following points should be considered:
 
 
 1.	Find a topic- If you don’t have a topic, your research will be undirected and inefficient. A topic could be provided to you by the organization itself or you might have come up with one on your own. Just keep in mind the question “is the research on this topic beneficial to me or the organization?”. On an organizational level the time and resources should also be considered in doing the research.
@@ -41,6 +63,12 @@ On the organizational level, Research is conducted to find out new Trends, topic
 
 7.	Citing the sources- Since plagiarism is a wrong thing to do and even a crime, always cite the sources that helped you to perform your research. The citation could be done in the bibliography page of the paper or the presentation.
 
+***
+
+
+
+## Research Practices
+
 
 ### To become better at doing research the following points should be considered:
 
@@ -48,7 +76,7 @@ On the organizational level, Research is conducted to find out new Trends, topic
 
 2.	This is particularly important if you're doing experimental research. Pick a really modest question to answer in that subtopic, one that wasn't answered before. Make sure it doesn't delve into unknowns that are very distant from what was answered before. Aim for only an incremental contribution.
 
-3.	Form an intelligent hypothesis and have a clear way to test it and to answer your research questions. If you've followed advice from 1 & 2, you should be on the right track to doing this. Have a clear definition of "when you're done".
+3.	Form an intelligent hypothesis and have a clear way to test it and to answer your researc2h questions. If you've followed advice from 1 & 2, you should be on the right track to doing this. Have a clear definition of "when you're done".
 
 4.	Involve whomever you're working with as much as you can. If you have an adviser/supervisor, talk to him/her. Depending on your and his/her preference, communication can be even more extensive.
 
@@ -64,140 +92,20 @@ On the organizational level, Research is conducted to find out new Trends, topic
 
 10.	Start outlining and writing things up well before you're ready to. This will help you focus on important things, organize your tasks. Just trust yourself, trust the process, and start writing.
 
-* * * 
-
-
-# Individual Task 2:
-
-
-
-**Aim:**
-
- 
-* What is HTML, JS and CSS?
-* Requirements to use HTML, JS and CSS.
-* How the Develop and deploy the same.
-* Various databases to be used and how
-
-
-Hypertext Markup Language (HTML), Cascading Style Sheets (CSS), and JavaScript are the languages that run the web. They’re very closely related, but they’re also designed for very specific tasks. Understanding how they interact will go a long way towards becoming a web developer.
-
-
-
-* HTML is for adding meaning to raw content by marking it up.
-* CSS is for formatting that marked up content.
-* JavaScript is for making that content and formatting interactive.
-
-
-
-Think of HTML as the abstract text and images behind a web page, CSS as the page that actually gets displayed, and JavaScript as the behaviors that can manipulate both HTML and CSS.
-
-
-
-**Requirements:**
-
-
-1.	Sound knowledge of the above-mentioned languages.
-2.	A computer or a laptop with a browser and a text editor.
-3.	Study material or a sound internet connection (for research only)
-
-
-To develop a project in HTML, JavaScript and CSS a basic text editor could be used, but for professional programming and debugging an IDE should be used. Following is the list of IDE’s used for professional development:
-
-
-* Visual Studio
-* IntelliJ IDEA
-* PyCharm
-* PhpStorm
-* WebStorm
-* Komodo IDE
-* Codeanywhere
-* Sublime Text 3
-* Eclipse IDE
-* NetBeans
-* Atom
-* Brackets.
-
-
-To deploy a project the various hosting platform could be used (and many more):
-
-* InfinityFree.net
-*	GoDaddy.com
-*	Blue host.com
-*	x10hosting.com
-*	Hostinger.com
-*	FreeHostia.com
-
-
-The various Databases which could be used with HTML, JS and CSS and PHP are (and many more)-
-
-
-* MySQL
-* Firebase
-* Microsoft Access
-* MongoDB
-* Redis
-* PostgreSQL
-
 
 * * * 
 
-
-# Individual Task 3:
-
-
-**Aim:** What are the practices for working on and reworking of existing codebases, languages, frameworks, platforms and etc. in web development & design projects.
-
-
-One way to understand the code is to create characterization tests and unit tests. You can also run a static analyzer over your code to identify potential problems. This will help you understand what the code actually does. And it will reveal any potentially problematic areas. Once you understand the code, you can make changes with greater confidence.
-
-1.	Review Documentation- Reviewing documentation of the original requirements will help you understand where the code came from. Having that documentation handy will help you improve the code — without compromising the system. Without this information, you could accidentally make changes that introduce undesirable behavior.
-
-2.	Only Rewrite Code When It’s Necessary- Rewriting an inherited codebase can be tempting. But it’s usually a mistake. It takes too much time and too many programmers to rewrite everything. And even if you do it, rewriting code can introduce new bugs. Or it can remove hidden functionality.
-
-3.	Try Refactoring Existing Code Instead- It’s better to try refactoring existing rather than rewrite it. And, it’s best to do it gradually. Refactoring is the process of changing the structure of the code — without changing its functionality. This cleans the code and makes it easier to understand. It also eliminates potential errors.
-
-When refactoring existing code, it’s best to:
-
-* Refactor code that has unit tests — so you know what you have.
-* Start with the deepest point of your code — it will be easiest to refactor.
-*	Test after refactoring — to make sure you didn’t break anything.
-*	Have a safety net — e.g., Continuous Integration — so you can revert to a previous build.
-*	Make Changes in Different Review Cycles
-*	Don’t make too many changes at once. It’s a bad idea to refactor in the same review cycle as functional changes.
-*	Plus, this makes it easier for code reviews. Isolated changes are much more obvious to the reviewer than a sea of changes.
-
-
-4.	Collaborate with Other Developers- You may not know the codebase very well. But some of your fellow developers probably do. It’s much faster to ask questions from those who know the codebase best. So, if it’s possible, collaborate with someone who knows it better than you do. A second set of eyes on the code may help you understand it better.
-
-5.	Keep New Code Clean- There’s a way to avoid making the code more problematic. And that’s by ensuring new code is clean. It ought to be written to adhere to best practices. You can’t control the quality of the inherited code. But you can make sure that the code you add is clean.
-
-6.	Do Further Research- Working with an inherited codebase gets easier with time. A junior developer may not understand why a codebase hasn’t been refactored (and may be keen to refactor it). But a senior developer will know when to leave it alone.
-
-* * *
-
-
-## Bibliography
-
+### Bibliography/References
 
 * https://collegeinfogeek.com/how-to-do-research/
 
 
 * https://www.quora.com/What-is-the-easiest-way-to-write-a-research-paper/answer/Sherif-R-Fahmy
 
-
-* https://www.internetingishard.com/html-and-css/introduction
-
-
-* https://wpbuffs.com/best-ides-for-web-development/
+* https://study.com/academy/lesson/what-is-research-definition-purpose-typical-researchers.html
 
 
-* https://www.guru99.com/free-web-hosting-sites.html
-
-
-* https://www.perforce.com/blog/qac/8-tips-working-legacy-code
-
----
+***
 
 
 ![image](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/raw/master/WhatsApp%20Image%202020-09-15%20at%2020.01.36.jpeg)
