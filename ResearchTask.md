@@ -37,7 +37,7 @@ Research can be about anything, and we hear about all different types of researc
 
 
 
-**The research process is really easy to implement and manage if broken down into steps.**
+The research process is really easy to implement and manage if broken down into steps.
 
 
 #### To research effectively, organize and put together a decent research paper the following points should be considered:
