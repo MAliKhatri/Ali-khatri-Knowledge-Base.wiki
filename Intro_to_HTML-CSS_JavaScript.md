@@ -31,7 +31,7 @@ Hypertext Markup Language (HTML), Cascading Style Sheets (CSS), and JavaScript a
 
 
 
-Think of HTML as the abstract text and images behind a web page, CSS as the page that actually gets displayed, and JavaScript as the behaviors that can manipulate both HTML and CSS.
+Think of HTML as the abstract text and images behind a web page, CSS as the page that actually gets displayed, and JavaScript as the behaviors that can manipulate both HTML and CSS. HTML, CSS and JavaScript are Front-end Languages, For the backend PHP is used along with the others.
 
 ***
 
