@@ -33,6 +33,8 @@ Hypertext Markup Language (HTML), Cascading Style Sheets (CSS), and JavaScript a
 
 Think of HTML as the abstract text and images behind a web page, CSS as the page that actually gets displayed, and JavaScript as the behaviors that can manipulate both HTML and CSS. HTML, CSS and JavaScript are Front-end Languages, For the backend PHP is used along with the others.
 
+![](https://fiverr-res.cloudinary.com/images/q_auto,f_auto/gigs/100816730/original/50b45095a82ba2958d7a64cc6c83a5009c82965c/do-html-css-javascript-and-jquery-coding.png)
+
 ***
 
 
@@ -61,6 +63,11 @@ To develop a project in HTML, JavaScript and CSS a basic text editor could be us
 * Atom
 * Brackets.
 
+![](https://pbs.twimg.com/profile_images/1278357302601347072/BGZIBPH9_400x400.jpg)
+
+
+![](https://miro.medium.com/max/400/0*DAfzCL4fuZltCqk3.png)
+
 
 ## To deploy a project the various hosting platform could be used (and many more):
 
@@ -71,6 +78,9 @@ To develop a project in HTML, JavaScript and CSS a basic text editor could be us
 *	Hostinger.com
 *	FreeHostia.com
 
+![](https://dt2sdf0db8zob.cloudfront.net/wp-content/uploads/2019/08/AwesomeScreenshot-infinityfree-net-2019-08-18_8_28.png)
+![](https://images.fastcompany.net/image/upload/w_596,c_limit,q_auto:best,f_auto/wp-cms/uploads/2020/01/11-godaddys-new-logo-highlights-its-human-side-copy.jpg )
+![]()
 
 ## The various Databases which could be used with HTML, JS and CSS and PHP are (and many more)-
 
@@ -82,6 +92,9 @@ To develop a project in HTML, JavaScript and CSS a basic text editor could be us
 * Redis
 * PostgreSQL
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTxRBXunLecrZycjI4mW06OcOS3t94SIIEu8Q&usqp=CAU)
+
+![](https://firebase.google.com/images/brand-guidelines/logo-built_white.png)
 
 * * * 
 
