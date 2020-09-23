@@ -1,3 +1,4 @@
+![](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/raw/master/WhatsApp%20Image%202020-09-15%20at%2019.10.46.jpeg)
 # Next Generation Technologies : Drones
 
 
@@ -106,7 +107,7 @@ If you’d like to contact the Ministry of Civil Aviation directly before you tr
 
 here are the most important rules to know for flying a drone in India.
 
-*All drones except those in the Nano category must be registered and issued a Unique Identification Number (UIN).
+**All drones except those in the Nano category must be registered and issued a Unique Identification Number (UIN).**
 
 * A permit is required for commercial drone operations (except for those in the Nano category flown below 50 feet and those in the Micro category flown below 200 feet).
 
@@ -246,6 +247,84 @@ Be sure to opt for a material that’s both flexible and strong, such as plastic
 Now that all the hard work is done, it’s time to take your drone for a spin! Don’t forget to choose an open space free from buildings, crowds of people, and aircrafts to avoid any unfortunate incidents.
 
 ![](https://www.thecasefarm.co.uk/wp-content/uploads/2018/03/diy-drone.jpg)
+
+
+***
+
+# FAQ related to drones
+
+
+ * **Q Are drones hard to fly?**
+
+With GPS position hold (like in your Sat-Nav) standard on most consumer drones these days, multirotors are becoming a lot easier to fly than days gone by. The learning curve for lightweight drones is around two weeks for someone to feel confident flying and filming, This would obviously depend on if the Pilot has previous experience with model aircrafts. First time drone pilots should practice in large open fields, keeping the drone in the right orientation and at a safe height. That being said with better technology coming out every year, drones are beginning to become smarter and thus much easier to fly. As a general rule of thumb, Ready-To-Fly drones are generally aimed towards everyone, be they beginner or advanced.
+
+
+
+* **Q How do I choose the best camera drone for me?**
+
+The first thing to think about when buying your camera drone is what do you want to achieve with it? Do you want to fly with FPV for fun? or do you want to make high quality aerial video’s for a career. Entry level drones such as the ProFlight Tracer and Proflight Maverick are a great low cost option to get you into the Drone game and learn the basics. However while these are very accessible they are not really designed to make high quality videos. If high quality videos is your goal then advanced drone’s would be the best option to achieve some great aerial footage. The next step up would be commercial drones which can be used in a number of different applications. The most popular uses for commercial drones currently are; Photography, Surveying, inspections, search and rescue and radiometric measurements (thermal) . The investment can be large but the returns from commercial work are substantial.
+
+
+* **Q So what's the advantage of having more Rotors?**
+
+More rotors = more lift, more rotors also make a craft more stable, Pro level Aerial drones often have more rotors for lifting heavy cameras. Other advantage of 6 or more rotors is the fact that some crafts can still fly if a motor or ESC (electronic speed controller) decides to stop working mid flight, While it’s not ideal most crafts with this amount of rotors can usually make it home, this is not the case with quadcopters.
+
+
+* **Q What does heavy lift drone mean?**
+
+
+The term heavy lift drone refers to a multi rotor that can take off and carry a large amount of weight, usually more than the total weight of the actual craft. Heavy lift drones usually have larger props and batteries than hobbiest drones.
+
+
+* **Q Can I fly a drone above the sea?**
+
+The short answer to this question is yes, but keep in mind sea spray can be very corrosive to electronics and motor windings, Its a good idea to keep you drone well up and out of the way of waves, drones are not commonly waterproof.
+What does take off weight mean?
+
+* **Q What happens to the drone if the connection fails?
+
+If the control signals from the remote control fail, the drone will stop in its current position, and after a few seconds will start its descent. This emergency landing scenario continues until the radio link is re-established or the drone has landed. For export systems we also have the option to have the drone automatically return to the launch site to land if the radio link fails.
+
+***
+
+# Bibliography/References
+
+https://internetofthingsagenda.techtarget.com/definition/drone
+
+https://www.bhphotovideo.com/explora/video/buying-guide/introduction-drones-and-uavs
+
+https://iceland-photo-tours.com/articles/aerial-and-drone-photography/an-introduction-to-drones
+
+https://www.dronesetc.com/products/upgrades-package-remote-control-rc-helicopter-flying-despicable-me-minion-quadcopter-drone-ar-drone-kids-toy-vs-fairy-doll-x5c
+
+https://www.bbc.com/news/world-south-asia-10713898#:~:text=Drones%20are%20used%20in%20situations,of%20activities%20on%20the%20ground.
+
+https://www.allerin.com/blog/10-stunning-applications-of-drone-technology
+
+https://pilotinstitute.com/before-flying-your-drone/
+
+https://www.sciencedirect.com/science/article/pii/S0360132319306705
+
+https://www.rolandberger.com/en/Point-of-View/Cargo-drones-The-future-of-parcel-delivery.html
+
+https://www.dronezon.com/learn-about-drones-quadcopters/what-is-drone-technology-or-how-does-drone-technology-work
+
+https://medium.com/successivetech/drone-technology-uses-and-applications-81dc90661515
+
+https://www.businessinsider.in/tech/news/drone-technology-uses-and-applications-for-commercial-industrial-and-military-drones-in-2020-and-the-future/articleshow/72874958.cms
+
+https://www.thecasefarm.co.uk/how-to-build-your-own-drone/
+
+https://www.dronesdirect.co.uk/content/faq
+
+https://heighttech.com/en/faq/
+
+***
+
+![](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/raw/master/WhatsApp%20Image%202020-09-15%20at%2020.01.36.jpeg)
+
+
+
 
 
 
