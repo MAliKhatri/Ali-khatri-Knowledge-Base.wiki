@@ -63,6 +63,8 @@ The research process is really easy to implement and manage if broken down into 
 
 7.	Citing the sources- Since plagiarism is a wrong thing to do and even a crime, always cite the sources that helped you to perform your research. The citation could be done in the bibliography page of the paper or the presentation.
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcR55gpwQQgTU_oHok6n17A1gvZC-iPYiZG2dQ&usqp=CAU)
+
 ***
 
 
