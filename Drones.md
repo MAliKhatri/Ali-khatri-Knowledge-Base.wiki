@@ -225,39 +225,27 @@ The tools you need will largely depend on the type of drone you want to build, h
 * Camera (if you want to build your own camera drone)
 * An RC receiver
 
-MAKING YOUR DRONE
+### MAKING YOUR DRONE
 Now you’ve got the parts, it’s time to put them all together! Read on to discover how to build a quadcopter drone:
 
-1. **CONSTRUCT A FRAME: **
+1. **CONSTRUCT A FRAME:**
 You can use whichever materials you like to construct the drone frame, just make sure to pick materials which can hold structure and shape, such as wood, plastic or metal. For a quadcopter, you’ll need to make your frame into an X shape, and each propeller will go on each point of the ‘X’.
 
-2. **ASSEMBLE YOUR DRONE’S MOTORS: **
-For this step, you’ll need to make holes in your frame for the motors. Then, fix the motor to the frame with screws and a screwdriver.
-If you’re building a drone from a kit, you may find that the motors come with mounts that make it easier for you to affix them to the frame.
+2. **FIND THE CORRECT MICROPROCESSOR AND THE SENSORS:**
+You need to find the purpose you are creating the drone for, find a proper chip, Arduino and raspberry pi are commonly used for this purpose as they are smaller and lighter in weight and give almost all the features a person needs for operating a drone. attach all the sensors on the correct pins and write software for the same. add a network sensor such that it could be controlled from a remote controller.
+
+4. **ATTACH A FLIGHT CONTROLLER:**
+A flight controller is an essential for any drone. This allows your drone to stay stable whilst in flight, and make sense of all the shifts and changes in the wind. You can make these yourself, however, it’s easier to get a ready-made controller if it’s your first time building a drone from scratch. for a very low level drone, Bluetooth and WIFI could be used. assemble the complete drone with all the programs embedded into the microprocessor.
 
 
-3. ATTACH THE LANDING GEAR
+5. **ATTACH THE LANDING GEAR:**
 You’ll need to attach landing gear to your drone to absorb the shock when it lands on solid ground. This will help you to avoid any costly repairs and accidents with your drone!
 Be sure to opt for a material that’s both flexible and strong, such as plastic, so that it absorbs the shock and doesn’t break.
 
-4. ATTACH 
-
-5. ADD YOUR FLIGHT CONTROLLER
-A flight controller is an essential for any drone. This allows your drone to stay stable whilst in flight, and make sense of all the shifts and changes in the wind. You can make these yourself, however, it’s easier to get a ready-made controller if it’s your first time building a drone from scratch.
-
-Once you’ve found the right controller, you need to mount it to your drone. Make sure to attach a piece of sponge underneath the controller to reduce the vibrations coming from the drone.
-
-
-7. TAKE YOUR DRONE FOR A SPIN!
+7. **TAKE YOUR DRONE FOR A SPIN!**
 Now that all the hard work is done, it’s time to take your drone for a spin! Don’t forget to choose an open space free from buildings, crowds of people, and aircrafts to avoid any unfortunate incidents.
 
-Opt for a custom drone case to keep your kit safe
-
-Here at the Case Farm, we stock a range of drone cases for fully-fledged drones such as the DJI Mavic Pro. However, if you’ve made yours from scratch, you’ll also need a protective solution to keep it safe whilst you’re on the move.
-
-Opt for a custom foam drone case to house your drone and it’s valuable components to keep it safe and sound no matter where you go.
-
-
+![](https://www.thecasefarm.co.uk/wp-content/uploads/2018/03/diy-drone.jpg)
 
 
 
