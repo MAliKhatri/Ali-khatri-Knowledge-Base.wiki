@@ -26,6 +26,8 @@ The various things a person should look for in the code base is the file structu
 
 One way to understand the code is to create characterization tests and unit tests. You can also run a static analyzer over your code to identify potential problems. This will help you understand what the code actually does. And it will reveal any potentially problematic areas. Once you understand the code, you can make changes with greater confidence.
 
+![](https://seesparkbox.com/uploads/featured_images/making-sense-of-other-peoples-code.png)
+
 
 ***
 
