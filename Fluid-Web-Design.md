@@ -81,7 +81,14 @@ body {
     background-color: whitesmoke;
 }
 ```
-<img src=D:\Curaksha\RIKB\1.png>
+
+![](https://github.com/MAliKhatri/Ali-khatri-Knowledge-Base/blob/master/1.png)
+
+![](https://github.com/MAliKhatri/Ali-khatri-Knowledge-Base/blob/master/2.png)
+
+![](https://github.com/MAliKhatri/Ali-khatri-Knowledge-Base/blob/master/3.png)
+
+***
 
 ## Limitations of Having a fluid design
 
@@ -89,6 +96,7 @@ A fluid design can also create challenges depending on the size of the browser.
 
 For instance, say you’re viewing a multi-column web layout on a smaller screen, like a mobile phone or a tablet. The content may look crowded and become difficult to read. On the opposite end of the spectrum, if you’re viewing the website on a large desktop or a smart TV, the content can look stretched. The styles and features of a website will affect fluid design, including how the amount of whitespace will depend on the size of the screen you’re viewing the website on.
 
+***
 
 
 
