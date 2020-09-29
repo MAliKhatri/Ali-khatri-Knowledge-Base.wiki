@@ -98,5 +98,5 @@ For instance, say you’re viewing a multi-column web layout on a smaller screen
 
 ***
 
-
+![](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/raw/master/WhatsApp%20Image%202020-09-15%20at%2020.01.36.jpeg)
 
