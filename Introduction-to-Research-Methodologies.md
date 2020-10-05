@@ -94,6 +94,8 @@ The research process is really easy to implement and manage if broken down into 
 
 10.	Start outlining and writing things up well before you're ready to. This will help you focus on important things, organize your tasks. Just trust yourself, trust the process, and start writing.
 
+![](https://ndownloader.figstatic.com/files/8542876/preview/8542876/page_3_width_860.png)
+
 
 * * * 
 
