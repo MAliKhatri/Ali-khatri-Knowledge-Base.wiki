@@ -36,6 +36,9 @@ There are different types of drones
 * Unmanned surface vehicle (USV), also known as "surface drone", for the operation on the surface of the water.
 * Unmanned underwater vehicle (UUV), also known as "underwater drone", for the operation underwater.
 
+![](https://github.com/MAliKhatri/Ali-khatri-Knowledge-Base/blob/master/drones.PNG)
+
+
 
 in the following article we will covering up on Aerial Drones which are commonly referred to as UAV's (Unmanned aerial vehicles).
 
