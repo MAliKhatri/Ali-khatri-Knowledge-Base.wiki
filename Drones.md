@@ -18,7 +18,28 @@ The use of a Drone is variable it could be used in many fields for important wor
 
 
 When you hear the word ‘drone’, most people’s first thought is some kind of high-tech military weapon, flying above the clouds while the pilot sits in a control room hundreds of miles away. 
-That’s not quite what we’re talking about here. More recently, the same term has been used to describe quadcopters: remote-control aircraft with four propellers. As the algorithms determining flight stability and control have become more sophisticated, these miniature aircraft have become cheaper and more accessible.
+
+A drone is rather a more general object
+
+There are different types of drones
+
+* Remote control vehicle (RC), such as radio-controlled cars or radio-controlled aircraft.
+* Unmanned ground vehicle (UGV), such as the autonomous cars, or unmanned combat vehicles (UCGV).
+* Unmanned aerial vehicle (UAV), unmanned aircraft.
+* Unmanned combat aerial vehicle (UCAV).
+* Medium-altitude long-endurance unmanned aerial vehicle (MALE).
+* Miniature UAV (SUAV).
+* Delivery drone.
+* Micro air vehicle (MAV).
+* Target drone.
+* Autonomous spaceport drone ship.
+* Unmanned surface vehicle (USV), also known as "surface drone", for the operation on the surface of the water.
+* Unmanned underwater vehicle (UUV), also known as "underwater drone", for the operation underwater.
+
+
+in the following article we will covering up on Aerial Drones which are commonly referred to as UAV's (Unmanned aerial vehicles).
+
+
 A drone could be a high-tech military equipment which is equipped with various sensors like a camera, thermal camera, missiles, bombs etc. or it could also be a children's toy which has just flying capabilities controlled by a remote.
 with the advancement of technology and Education, people have taken keen interest in the concept of drones, and therefore drones are being made by them on their using using the various sub components.  
 
@@ -125,15 +146,13 @@ here are the most important rules to know for flying a drone in India.
 
 #### Registration is required for all but the Nano category.
 
-* Nano: Less than or equal to 250 grams (.55 pounds)
-
-* Micro: From 250 grams (.55 pounds) to 2kg (4.4 pounds)
-
-* Small: From 2kg (4.4 pounds) to 25kg (55 pounds)
-
-* Medium: From 25kg (55 pounds) to 150kg (330 pounds)
-
-* Large: Greater than 150kg (330 pounds)
+| Drone Type   | Weight (in kgs) |
+| ----------- | ----------- |
+| Nano   |  0 to 0.25    |
+| Micro   | 0.25 to 2      |
+| Small | 2 to 25 |
+| Medium | 25 to 150 |
+| Large | >150 |
 
 #### Required Drone Equipment in India
 
