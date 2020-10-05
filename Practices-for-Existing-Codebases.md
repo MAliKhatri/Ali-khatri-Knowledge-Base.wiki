@@ -60,6 +60,8 @@ When refactoring existing code, it’s best to:
 
 6.	Do Further Research- Working with an inherited codebase gets easier with time. A junior developer may not understand why a codebase hasn’t been refactored (and may be keen to refactor it). But a senior developer will know when to leave it alone.
 
+![](https://github.com/MAliKhatri/Ali-khatri-Knowledge-Base/blob/master/SafetyTechniquesForExistingProject.jpg)
+
 ***
 
 ### Bibliography/References
