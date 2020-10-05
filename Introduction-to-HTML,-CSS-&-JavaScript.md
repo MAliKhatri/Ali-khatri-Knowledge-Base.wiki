@@ -71,6 +71,8 @@ To develop a project in HTML, JavaScript and CSS a basic text editor could be us
 
 ## To deploy a project the various hosting platform could be used (and many more):
 
+
+* Curaksha.net
 *    InfinityFree.net
 *	GoDaddy.com
 *	Blue host.com
